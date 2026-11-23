@@ -1,5 +1,7 @@
 # Entros Voter Weight Plugin
 
+> **Status:** This repository holds a Solana devnet reference addin in maintenance mode. Entros paused Solana mainnet deployment pending customer demand and tracks active engineering at [entros.io/roadmap](https://entros.io/roadmap).
+
 SPL Governance voter weight plugin for [Entros Protocol](https://entros.io).
 
 ## What it is
